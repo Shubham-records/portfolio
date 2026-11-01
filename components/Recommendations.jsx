@@ -7,38 +7,38 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 const testimonials = [
   {
-    name: 'Amit Desai',
+    name: 'Chandra Sekhar',
     role: 'Manager, Odiware',
     quote:
       '"Shubham is an exceptional developer who truly understands business needs. His ability to own entire features from concept to production made him an invaluable asset to Odiware. His work on the HVAC ERP system alone saved our clients countless hours. He doesn\'t just write code; he builds solutions."',
   },
   {
-    name: 'Priya Singh',
+    name: 'Tanmay Biswal',
     role: 'Tech Lead, Odiware',
     quote:
       '"Working alongside Shubham has been fantastic. He quickly adapted to our tech stack and consistently delivered high-quality, maintainable code. Whether he was tackling complex integrations or optimizing the frontend, his problem-solving skills and structured approach always stood out."',
   },
   {
-    name: 'Michael Vance',
+    name: 'Shamgar',
     role: 'Director, HVAC Services',
     quote:
       '"Shubham built an end-to-end platform that completely transformed how we manage our sales and installations. The system he developed is fast, intuitive, and handles our complex commission structures flawlessly. He was responsive to our requirements and delivered beyond our expectations."',
   },
   /* Duplicate cards for seamless infinite loop */
   {
-    name: 'Amit Desai',
+    name: 'Chandra Sekhar',
     role: 'Manager, Odiware',
     quote:
       '"Shubham is an exceptional developer who truly understands business needs. His ability to own entire features from concept to production made him an invaluable asset to Odiware. His work on the HVAC ERP system alone saved our clients countless hours. He doesn\'t just write code; he builds solutions."',
   },
   {
-    name: 'Priya Singh',
+    name: 'Tanmay Biswal',
     role: 'Tech Lead, Odiware',
     quote:
       '"Working alongside Shubham has been fantastic. He quickly adapted to our tech stack and consistently delivered high-quality, maintainable code. Whether he was tackling complex integrations or optimizing the frontend, his problem-solving skills and structured approach always stood out."',
   },
   {
-    name: 'Michael Vance',
+    name: 'Shamgar',
     role: 'Director, HVAC Services',
     quote:
       '"Shubham built an end-to-end platform that completely transformed how we manage our sales and installations. The system he developed is fast, intuitive, and handles our complex commission structures flawlessly. He was responsive to our requirements and delivered beyond our expectations."',
