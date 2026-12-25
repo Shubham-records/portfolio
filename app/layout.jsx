@@ -1,30 +1,25 @@
-import { Inter, Kalam, Oswald, Cormorant_Garamond } from 'next/font/google';
+import { Schibsted_Grotesk } from 'next/font/google';
 import './globals.css';
-import SmoothScrolling from '@/components/SmoothScrolling';
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-body' });
-const kalam = Kalam({ weight: ['300', '400', '700'], subsets: ['latin'], variable: '--font-hand' });
-const oswald = Oswald({ subsets: ['latin'], variable: '--font-primary' });
-const cormorant = Cormorant_Garamond({ weight: ['300', '400', '500', '600', '700'], subsets: ['latin'], variable: '--font-secondary' });
+const sans = Schibsted_Grotesk({ subsets: ['latin'], variable: '--font-sans' });
+
+const title = 'Shubham Kumar Pal, full stack developer';
+const description =
+  'Shubham Kumar Pal builds ERP systems, SaaS products and animated websites with Python, Odoo, FastAPI, React and Next.js.';
 
 export const metadata = {
-  title: 'Shubham Pal — Developer & Creator',
-  description: 'Portfolio of Shubham Pal — Developer, Creator, and Builder of digital experiences.',
+  metadataBase: new URL('https://portfolio-qoi.pages.dev'),
+  title,
+  description,
+  alternates: { canonical: '/' },
+  icons: { icon: '/favicon.svg' },
+  openGraph: { title, description, url: '/', type: 'website', images: ['/mine.jpeg'] },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${inter.variable} ${kalam.variable} ${oswald.variable} ${cormorant.variable}`} suppressHydrationWarning>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=BJCree:wght@400;500;600;700&display=swap" rel="stylesheet" />
-      </head>
-      <body className="antialiased font-body bg-black text-white" suppressHydrationWarning>
-        <SmoothScrolling>
-          {children}
-        </SmoothScrolling>
-      </body>
+    <html lang="en" className={sans.variable}>
+      <body>{children}</body>
     </html>
   );
 }
